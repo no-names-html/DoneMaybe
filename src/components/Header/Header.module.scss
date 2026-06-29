@@ -1,0 +1,31 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: #0fb7c09e;
+  // color: white;
+  border-radius: 0 0 10px 10px;
+
+  &__title {
+    margin: 0 0 5px 5px;
+    font-size: 24px;
+  }
+
+  &__logoContainer {
+    display: flex;
+    align-items: center;
+  }
+
+  &__descroption {
+    margin: 0;
+  }
+}
+
+.logo {
+  height: 40px;
+}
+
+.appNameBlock {
+  padding-left: 10px;
+}

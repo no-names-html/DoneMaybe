@@ -1,0 +1,45 @@
+.modal {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba($color: #000000, $alpha: 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.139);
+    padding: 10px;
+  }
+
+  &__content {
+    padding: 10px;
+    height: 100%;
+  }
+
+  &__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    bottom: 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.139);
+    padding: 10px;
+  }
+}
+
+.paper {
+  background-color: white;
+  border-radius: 10px;
+  min-width: 250px;
+  width: 95vw;
+  height: 95vh;
+  max-width: 1130px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}

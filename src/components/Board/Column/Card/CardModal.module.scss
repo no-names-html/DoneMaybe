@@ -1,0 +1,27 @@
+.dropDownBlock {
+  position: relative;
+  // top: 100%;
+  // left: 0;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  margin-top: 5px;
+  border-radius: 7px;
+  padding: 10px;
+  z-index: 1000;
+  max-width: 400px;
+}
+
+.defaultBadge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0;
+}
+
+.fullBadgeInput {
+  height: 37px;
+  width: 100%;
+  background-color: transparent;
+  border: transparent;
+  text-align: center;
+}

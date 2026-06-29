@@ -1,0 +1,103 @@
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px 20px;
+  width: 280px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e8e8e8;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-between;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(180deg, #6366f1 0%, #8b5cf6 100%);
+    opacity: 0;
+    transition: opacity 0.2s ease;
+  }
+
+  &:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    transform: translateY(-2px);
+    border-color: #d4d4d4;
+
+    &::before {
+      opacity: 1;
+    }
+  }
+
+  &:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+
+  &__main {
+    display: flex;
+    flex-direction: column;
+
+    &__title {
+      font-size: 16px;
+      font-weight: 600;
+      color: #171717;
+      margin: 0 0 8px 0;
+      line-height: 1.4;
+      letter-spacing: -0.01em;
+      word-wrap: break-word;
+    }
+
+    &__description {
+      font-size: 14px;
+      font-weight: 400;
+      color: #737373;
+      margin: 0;
+      line-height: 1.6;
+      word-wrap: break-word;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+  }
+
+  &__badges {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+
+    &__badge {
+      width: 5px;
+      height: stretch;
+      border-radius: 10px;
+    }
+  }
+}
+
+// // Темна тема (опціонально)
+// @media (prefers-color-scheme: dark) {
+//   .card {
+//     background: #1c1c1c;
+//     border-color: #2a2a2a;
+//     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+
+//     &:hover {
+//       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+//       border-color: #3a3a3a;
+//     }
+
+//     &__title {
+//       color: #fafafa;
+//     }
+
+//     &__description {
+//       color: #a3a3a3;
+//     }
+//   }
+// }

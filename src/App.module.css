@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  padding: 0;
+  /* background-color: rgb(73, 73, 73); */
+}
+
+.mainPage {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+}

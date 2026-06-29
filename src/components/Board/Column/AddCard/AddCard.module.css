@@ -1,0 +1,62 @@
+.formCard {
+  width: 100%;
+  height: 70px;
+  border: 1px solid black;
+  border-radius: 10px;
+  background-color: #ffffff5e;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.inputsPlace {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.input {
+  /* Затираємо всі дефолтні стилі */
+  border: none;
+  outline: none;
+  background: none;
+  box-shadow: none;
+  padding: 0;
+  margin: 0;
+
+  /* Затираємо appearance */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+
+  /* Текстові стилі */
+  font-family: inherit;
+  font-size: 14px;
+  color: inherit;
+  width: 100%;
+
+  /* Прибираємо всі hover/focus ефекти */
+  &:hover,
+  &:focus,
+  &:active {
+    border: none;
+    outline: none;
+    box-shadow: none;
+    background: none;
+  }
+
+  /* Прибираємо автозаповнення стилі */
+  &:-webkit-autofill,
+  &:-webkit-autofill:hover,
+  &:-webkit-autofill:focus,
+  &:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 1000px transparent inset;
+    -webkit-text-fill-color: inherit;
+    transition: background-color 5000s ease-in-out 0s;
+  }
+
+  /* Placeholder */
+  &::placeholder {
+    color: #999;
+    opacity: 1;
+  }
+}
